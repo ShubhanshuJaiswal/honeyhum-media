@@ -2,10 +2,10 @@
 Usage: python3 compile.py plan.json LIBRARY_DIR OUT_DIR
 plan.json: {"date": "...", "title": "...", "songs": ["id1", "id2", ...], "thumb": {"song": "id1", "t": 12.0, "text": "TWINKLE\\nTWINKLE"},
             "description": "... {CHAPTERS} ...", "tags": [...]}
-Output: OUT_DIR/compilation.mp4 (<= 1.5 GB; Uplika takes up to 2 GB), thumb.jpg, manifest.json"""
+Output: OUT_DIR/compilation.mp4 (720p, <= 95 MB for GitHub raw hosting), thumb.jpg, manifest.json"""
 import sys, os, json, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
-MAX_MB = 1500
+MAX_MB = 90   # GitHub raw files must stay under 100 MB
 
 def probe(p): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout)
 def ts(s): s = int(round(s)); return f"{s // 3600}:{s % 3600 // 60:02d}:{s % 60:02d}" if s >= 3600 else f"{s // 60}:{s % 60:02d}"
@@ -20,12 +20,14 @@ def main(plan_path, lib, out):
             d = probe(os.path.join(lib, sid + ".mp4")); chapters.append((t, m["title"])); t += d
             f.write(f"file '{os.path.join(lib, sid + '.mp4')}'\n")
     total = t
-    # bitrate budget for the size cap (audio 128k)
-    vk = int(min(2600, (MAX_MB * 8 * 1024 / total) - 140))
-    comp = os.path.join(out, "compilation.mp4")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst,
-                    "-c:v", "libx264", "-preset", "veryfast", "-b:v", f"{vk}k", "-maxrate", f"{int(vk*1.35)}k", "-bufsize", f"{vk*2}k",
-                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", comp + ".tmp.mp4"], check=True)
+    # 720p, tuned for animation, sized to stay under GitHub's 100 MB file limit (Uplika fetches it from raw.githubusercontent.com)
+    comp = os.path.join(out, "compilation.mp4"); vk = int(min(1500, (MAX_MB * 8 * 1000 / total) - 72))
+    for attempt in range(3):
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-vf", "scale=1280:720:flags=lanczos",
+                        "-c:v", "libx264", "-preset", "slow", "-tune", "animation", "-b:v", f"{vk}k", "-maxrate", f"{int(vk*1.6)}k", "-bufsize", f"{vk*3}k",
+                        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "64k", "-ac", "2", "-ar", "44100", "-movflags", "+faststart", comp + ".tmp.mp4"], check=True)
+        if os.path.getsize(comp + ".tmp.mp4") / 1e6 <= 95: break
+        vk = int(vk * .85)
     os.replace(comp + ".tmp.mp4", comp)
     size = os.path.getsize(comp) / 1e6
     chap = "\n".join(f"{ts(a)} {b}" for a, b in chapters)

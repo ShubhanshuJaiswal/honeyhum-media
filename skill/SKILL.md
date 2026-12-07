@@ -26,8 +26,8 @@ Rules
 
 ## 0. Is there anything to do?
 Publish day = today (Europe/Amsterdam), publish time 15:30. If Uplika `list_posts` (status scheduled,published;
-since today) already shows a HoneyHum YouTube post for today, or today's release `day-YYYY-MM-DD` already exists in
-the repo, stop and tell the owner in one line.
+since today) already shows a HoneyHum YouTube post for today, or `https://raw.githubusercontent.com/ShubhanshuJaiswal/honeyhum-media/daily/manifest.json`
+already has today's date, stop and tell the owner in one line.
 
 ## 1. Set up (about 5 minutes)
 ```bash
@@ -47,9 +47,13 @@ If the repo does not exist or add_repo is refused: render the songs anyway, deli
 create a public empty repo `ShubhanshuJaiswal/honeyhum-media`. Chrome is at /usr/bin/google-chrome. If a download
 fails, retry once; if it still fails, stop and tell the owner.
 
-Library: release tag `library` in the repo holds `<id>.mp4` + `<id>.json` for every finished song;
-`library.json` (main branch) lists them: `[{"id","title","duration","kind","sets","added","last_used"}]`.
-Download only the songs today's compilation needs: `gh release download library -R ShubhanshuJaiswal/honeyhum-media -p "<id>.*" -D /home/claude/hh/library`.
+Hosting (GitHub releases are not available to these sessions, so everything is plain git; every file < 100 MB):
+- branch `main`: engine/, songs/ (all specs), library.json, history.json, skill/ (a copy of this skill).
+- branch `library`: `<id>.mp4` + `<id>.json` + `<id>_thumb.jpg` for every finished song.
+- branch `daily`: one commit, replaced each day: compilation.mp4, thumb.jpg, manifest.json.
+`library.json` (main) lists the songs: `[{"id","title","duration","kind","sets","added","last_used"}]`.
+Download only the songs today's compilation needs: `curl -sL -o /home/claude/hh/library/<id>.mp4 https://raw.githubusercontent.com/ShubhanshuJaiswal/honeyhum-media/library/<id>.mp4`
+(same for `<id>.json`).
 
 ## 2. Write today's 2 song specs: /home/claude/hh/songs/<id>.json
 Read library.json and history.json first: never repeat a song id; alternate one classic + one original most days;
@@ -136,31 +140,43 @@ same order as yesterday), until 30:00-33:00 in total. Write /home/claude/hh/plan
 ```bash
 cd /home/claude/hh/engine && python3 compile.py ../plan.json /home/claude/hh/library /home/claude/hh/out
 ```
-Output: out/compilation.mp4 (re-encoded, at most ~1.5 GB; Uplika takes up to 2 GB), out/thumb.jpg, out/manifest.json
+Output: out/compilation.mp4 (720p tuned for animation, at most 95 MB so GitHub can serve it), out/thumb.jpg, out/manifest.json
 (description with chapters filled in). Titles: lead with the strongest song + "& More Nursery Rhymes & Kids Songs |
 HoneyHum" (<= 100 characters), or a theme ("Bedtime Songs for Babies | 30 Min | HoneyHum"). Thumbnail text: 1-2 short
 uppercase lines from the lead song, never the full title.
 
-Check: duration 28-35 min, size under 1.6 GB, thumb.jpg under 2 MB, a contact sheet of ~10 frames across the compilation, the thumbnail.
+Check: duration 28-35 min, size under 95 MB, thumb.jpg under 2 MB, a contact sheet of ~10 frames across the compilation, the thumbnail.
 
 ### Bootstrap (library under 28 minutes)
-On the first days render up to 3 new songs per run (start with the two example specs if they are not in the
-library yet), upload them, and skip the compilation and the YouTube post. Send the owner the new songs (step 7b
+On the first days render up to 3 new songs per run (start with `baa-baa-black-sheep` if it is not in the library
+yet; `twinkle-star` already is), upload them to `library`, and skip the compilation and the YouTube post. Send the owner the new songs (step 7b
 style, one at most if large) and say how many minutes the library has and when the first compilation will go out.
 
 ## 5. Host on GitHub
+New songs onto `library` without downloading the old ones (partial clone), then drop old history so the repo stays
+small:
 ```bash
-cd /home/claude/hh/repo
-gh release view library -R ShubhanshuJaiswal/honeyhum-media >/dev/null 2>&1 || gh release create library -R ShubhanshuJaiswal/honeyhum-media -t "Song library" -n "HoneyHum songs"
-gh release upload library /home/claude/hh/library/<new-id>.mp4 /home/claude/hh/library/<new-id>.json -R ShubhanshuJaiswal/honeyhum-media --clobber
-gh release create day-YYYY-MM-DD /home/claude/hh/out/compilation.mp4 /home/claude/hh/out/thumb.jpg -R ShubhanshuJaiswal/honeyhum-media -t "HoneyHum YYYY-MM-DD" -n "<title>"
+cd /home/claude/hh && rm -rf lib && git clone -q --depth 1 --filter=blob:none --no-checkout -b library https://github.com/ShubhanshuJaiswal/honeyhum-media lib
+cd lib && git sparse-checkout set --no-cone '/*.json' && git checkout -q library
+cp /home/claude/hh/library/<new-id>.mp4 /home/claude/hh/library/<new-id>.json . && cp /home/claude/hh/out/thumb.jpg <new-id>_thumb.jpg  # thumb only for the lead song
+git add --sparse -A && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Add <ids>"
+# squash to a single commit that reuses the same tree (no re-upload), so deleted songs' history can be collected
+NEW=$(git -c user.name=Claude -c user.email=noreply@anthropic.com commit-tree HEAD^{tree} -m "HoneyHum song library")
+git push -f https://github.com/ShubhanshuJaiswal/honeyhum-media $NEW:library
 ```
-Then update main: library.json (new songs + `last_used` for every song in today's compilation), history.json
-(append `{"date", "title", "songs", "new"}`, keep 60 days), songs/ (today's specs), engine/ (copy back
-/home/claude/hh/engine without node_modules, web/data and gu.sf2), and a copy of this skill in skill/. Commit and
-push normally (not force). Delete `day-*` releases older than 4 days (`gh release delete <tag> -y --cleanup-tag`).
-Check the asset URL answers: `curl -sIL https://github.com/ShubhanshuJaiswal/honeyhum-media/releases/download/day-YYYY-MM-DD/compilation.mp4 | grep -E "^HTTP" | tail -1`.
-If `gh release` is refused, keep files under 95 MB in the repo instead (songs only) and deliver the compilation by 7b.
+Keep at most 60 songs: when over, `git rm --sparse` the songs with the oldest `last_used` (never one added in the last
+14 days) before the commit, and drop them from library.json.
+Daily branch (orphan, replaced):
+```bash
+rm -rf /tmp/hhday && mkdir /tmp/hhday && cd /tmp/hhday && git init -q -b daily
+cp /home/claude/hh/out/compilation.mp4 /home/claude/hh/out/thumb.jpg /home/claude/hh/out/manifest.json . && git add -A
+git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "HoneyHum YYYY-MM-DD" && git push -f https://github.com/ShubhanshuJaiswal/honeyhum-media HEAD:daily
+curl -sI https://raw.githubusercontent.com/ShubhanshuJaiswal/honeyhum-media/daily/compilation.mp4 | grep -iE "^HTTP|content-length"   # expect 200 and the file size
+```
+Then main (normal push, not force): library.json (new songs + `last_used` for every song in today's compilation),
+history.json (append `{"date", "title", "songs", "new"}`, keep 60 days), songs/ (today's specs), engine/ (copy back
+/home/claude/hh/engine without node_modules, web/data and gu.sf2) and skill/ (this skill's folder). If a push is
+refused, go to 7b and say so.
 
 ## 6. Schedule on YouTube with Uplika
 HoneyHum's YouTube channel is connected in Uplika (account `conn_9dcf28730d7d7ceb`, handle honeyhum-m6f). Never use
@@ -168,11 +184,10 @@ Metricool for HoneyHum (Metricool belongs to TinyBlockWorld, blogId 8640985).
 1. `list_accounts`: the YouTube account above must be `active` with health `ok` and empty publishMissing; otherwise
    go to 7b and tell the owner to reconnect it at https://uplika.com/dashboard/connections. If the id changed, use
    the YouTube account whose displayName is Honeyhum. `get_quota` for it: YouTube allows 5 posts a day.
-2. Media: `media_from_url` with the release URL
-   `https://github.com/ShubhanshuJaiswal/honeyhum-media/releases/download/day-YYYY-MM-DD/compilation.mp4` and again
-   for `.../thumb.jpg` (both `aiGenerated: false`: it is an obvious cartoon, not realistic footage). If the URL is
-   refused (redirect or download error), use `media_presign` + PUT the file with curl + `media_complete`; if that
-   also fails, go to 7b.
+2. Media: `media_from_url` with `https://raw.githubusercontent.com/ShubhanshuJaiswal/honeyhum-media/daily/compilation.mp4` and again with
+   `https://raw.githubusercontent.com/ShubhanshuJaiswal/honeyhum-media/daily/thumb.jpg` (both `aiGenerated: false`: an obvious cartoon, not realistic footage;
+   give the thumbnail an altText). Uploading from the workspace with media_presign does not work (the upload host is
+   blocked here). If media_from_url fails, retry once after a minute, then go to 7b.
 3. `publish` with accountIds [that id], content = the description from manifest.json (YouTube counts 5000 UTF-8
    bytes; check it), mediaIds [video id], scheduledAt = today 15:30 with +01:00 (winter) / +02:00 (summer), and
 ```json
@@ -193,7 +208,7 @@ minutes, anything decided or fixed, anything that failed. `SendUserFile` (proact
 
 ### 7b. Fallback: manual upload
 Send thumb.jpg with `SendUserFile` (proactive, attach) and one message with: the download link of the compilation
-(release asset URL; if there is no repo, send the file itself if it is under 500 MB), title, description (with
+(`https://raw.githubusercontent.com/ShubhanshuJaiswal/honeyhum-media/daily/compilation.mp4`; if it is not hosted, send the file itself), title, description (with
 chapters), tags, and the upload settings: Audience "Yes, it's made for kids", category Education, altered or
 synthetic content "No" (obvious cartoon), publish today 15:30. Say why automatic scheduling did not happen and
 what would fix it.

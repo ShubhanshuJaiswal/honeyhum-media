@@ -17,7 +17,9 @@ def main(spec_path, lib):
     video = os.path.join(work, "video.mp4")
     if not os.path.exists(video): run("python3", os.path.join(HERE, "render.py"), "data/" + sid + ".json", video)
     out = os.path.join(lib, sid + ".mp4")
-    run("ffmpeg", "-v", "error", "-y", "-i", video, "-i", mix, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
+    # library copy: 1080p capped at ~3.5 Mbps so even a 3-minute song stays under GitHub's 100 MB file limit
+    run("ffmpeg", "-v", "error", "-y", "-i", video, "-i", mix, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+        "-maxrate", "3500k", "-bufsize", "7000k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
         "-shortest", "-movflags", "+faststart", out + ".tmp.mp4")
     os.replace(out + ".tmp.mp4", out)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], capture_output=True, text=True).stdout)
