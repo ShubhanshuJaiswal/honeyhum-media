@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Fredoka;font-weight:700;src:url(node_modules/@fontsource/fredoka/files/fredoka-latin-700-normal.woff2)}
+@font-face{font-family:Fredoka;font-weight:600;src:url(node_modules/@fontsource/fredoka/files/fredoka-latin-600-normal.woff2)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000;font-family:Fredoka,sans-serif}
+canvas{position:absolute;left:0;top:0}
+#lyr{position:absolute;left:0;right:0;bottom:52px;display:flex;justify-content:center}
+#pill{background:rgba(255,255,255,.93);border-radius:64px;padding:20px 54px 22px;box-shadow:0 8px 0 rgba(43,45,110,.2),0 0 0 6px rgba(255,255,255,.35);
+ font-weight:700;font-size:64px;color:#2b2d6e;white-space:nowrap;opacity:0}
+#pill span{display:inline-block}
+#pill span.on{color:#ff5a36}
+#ball{position:absolute;width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff 0 18%,#ff7bb5 22% 100%);box-shadow:0 3px 0 rgba(0,0,0,.15);opacity:0}
+#brand{position:absolute;left:0;right:0;top:120px;text-align:center;font-weight:700;font-size:76px;color:#fff;-webkit-text-stroke:10px #ff9a1f;paint-order:stroke fill;opacity:0;letter-spacing:2px}
+#title{position:absolute;left:120px;right:120px;top:250px;text-align:center;font-weight:700;font-size:136px;line-height:1.08;-webkit-text-stroke:12px #fff;paint-order:stroke fill;filter:drop-shadow(0 12px 0 rgba(43,45,110,.35))}
+#title span{display:inline-block}
+#outro{position:absolute;left:0;right:0;top:200px;text-align:center;font-weight:700;font-size:120px;-webkit-text-stroke:12px #fff;color:#ff5a36;paint-order:stroke fill;filter:drop-shadow(0 12px 0 rgba(43,45,110,.35));opacity:0}
+</style></head><body>
+<div id="brand"></div><div id="title"></div><div id="outro"></div><div id="secname"></div>
+<div id="lyr"><div id="pill"></div></div><div id="ball"></div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="director.js"></script>
+</body></html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><style>html,body{margin:0;width:1920px;height:1080px;overflow:hidden}</style></head><body>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import {THREE,scene,camera,composer,sun,M,mesh,GEO,skyTexture} from './core.js';
+import {makeFamily,starChar,animal,applyPose} from './cast.js';
+scene.background=skyTexture('#59b4ff','#a6dcff','#e8f7ff');
+mesh(new THREE.CircleGeometry(30,64),M(0x8fd16a,.9),scene,[0,0,0],1,[-Math.PI/2,0,0]);
+const F=makeFamily({cast:{baby:{name:'Pip'},sis:{name:'Posy'},mom:{name:'Mum'},dad:{name:'Dad'}}});
+const L=[['dad',-2.4],['mom',-1.2],['baby',0],['sis',1.1],['pup',2.0]];
+L.forEach(([k,x])=>{scene.add(F[k].root);F[k].root.position.x=x;applyPose(F[k],{mouth:k=='baby'?.6:0,rraise:k=='sis'?2.5:.12},0)});
+const st=starChar();scene.add(st.root);st.root.position.set(3.2,1.2,0);applyPose(st,{glow:1,mouth:.3},0);
+['sheep','cow','pig','duck'].forEach((a,i)=>{const c=animal(a);scene.add(c.root);c.root.position.set(-3+i*2,0,-3);applyPose(c,{},0)});
+window.shot=(p,l)=>{camera.position.set(...p);camera.lookAt(...l);composer.render();};
+shot([0,1.3,7.5],[0,.9,0]);window.READY=true;
+</script></body></html>

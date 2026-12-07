@@ -1,0 +1,27 @@
+{
+ "id": "baa-baa-black-sheep",
+ "title": "Baa Baa Black Sheep",
+ "kind": "classic",
+ "tags": ["baa baa black sheep", "farm animals", "nursery rhymes"],
+ "bpm": 104,
+ "set": "farm",
+ "time": "day",
+ "cast": ["baby", "sis", "mom", "dad", "pup", "blacksheep", "cow", "duck"],
+ "arrangement": {"melody": "xylophone", "chords": "guitar", "chord_style": "strum", "bass": "acoustic_bass", "drums": "soft", "pad": null, "melody2": "flute"},
+ "intro_bars": 2, "intro_chords": "C:4 G:4",
+ "outro_bars": 2, "outro_chords": "C:8",
+ "outro_text": "Thank you, little sheep!",
+ "thumb_t": 9.5,
+ "sections": [
+  {"name": "Baa Baa Black Sheep", "place": {"blacksheep": [0, 0, -0.2, 0], "baby": [-1.5, 0.4, 0.4], "sis": [1.5, 0.3, -0.4], "mom": [-3, -0.6, 0.5], "dad": [3, -0.8, -0.5], "pup": [-0.8, 1.4, 0.2], "cow": [-4.6, -3.0, 0.4], "duck": [2.2, 1.2, -0.3]},
+   "lines": [
+   {"lyric": "Baa, baa, black sheep, have you a-ny wool?", "notes": "C4:1 C4:1 G4:1 G4:1 A4:.5 A4:.5 A4:.5 A4:.5 G4:2", "chords": "C:4 F:2 C:2", "singer": "baby", "shot": "two:baby,blacksheep", "do": {"baby": "point", "blacksheep": "wag"}},
+   {"lyric": "Yes sir, yes sir, three bags full!", "notes": "F4:1 F4:1 E4:1 E4:1 D4:1 D4:1 C4:2", "chords": "F:2 C:2 G:2 C:2", "singer": "sis", "shot": "medium:blacksheep", "do": {"blacksheep": "jump", "*": "clap"}},
+   {"lyric": "One for the mas-ter, and one for the dame,", "notes": "G4:1 G4:.5 G4:.5 F4:1 F4:1 E4:.5 E4:.5 E4:.5 E4:.5 D4:2", "chords": "C:2 F:2 C:2 G:2", "singer": "dad", "shot": "medium:dad", "do": {"dad": "wave", "mom": "wave"}},
+   {"lyric": "And one for the lit-tle boy who lives down the lane.", "notes": "G4:.5 G4:.5 G4:.5 G4:.5 F4:.5 F4:.5 F4:1 E4:.5 E4:.5 E4:.5 E4:.5 D4:2", "chords": "C:2 F:2 C:2 G:2", "singer": "mom", "shot": "close:baby", "do": {"baby": "cheer"}},
+   {"lyric": "Baa, baa, black sheep, have you a-ny wool?", "notes": "C4:1 C4:1 G4:1 G4:1 A4:.5 A4:.5 A4:.5 A4:.5 G4:2", "chords": "C:4 F:2 C:2", "singer": "all", "shot": "wide", "do": {"*": "dance"}},
+   {"lyric": "Yes sir, yes sir, three bags full!", "notes": "F4:1 F4:1 E4:1 E4:1 D4:1 D4:1 C4:2", "chords": "F:2 C:2 G:2 C:2", "singer": "all", "shot": "orbit", "do": {"*": "dance"}}
+  ]},
+  {"name": "Farm Dance", "instrumental": "C:4 F:4 G:4 C:4", "melody": "C5:1 C5:1 G5:1 G5:1 A5:.5 A5:.5 A5:.5 A5:.5 G5:2 F5:1 F5:1 E5:1 E5:1 D5:1 D5:1 C5:2", "shot": "orbit", "do": {"*": "dance"}}
+ ]
+}
