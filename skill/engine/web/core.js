@@ -8,7 +8,9 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 export { THREE };
 
-export const W = 1920, H = 1080;
+export const VERT = new URLSearchParams(location.search).get('v') === '1';
+export const W = VERT ? 1080 : 1920, H = VERT ? 1920 : 1080;
+document.body.style.width = W + 'px'; document.body.style.height = H + 'px'; if (VERT) document.body.classList.add('vert');
 export const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setSize(W, H); renderer.setPixelRatio(1);
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -16,7 +18,7 @@ renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 
 document.body.prepend(renderer.domElement);
 
 export const scene = new THREE.Scene();
-export const camera = new THREE.PerspectiveCamera(38, W / H, 0.05, 500);
+export const camera = new THREE.PerspectiveCamera(VERT ? 52 : 38, W / H, 0.05, 500);
 const pmrem = new THREE.PMREMGenerator(renderer);
 export const envTex = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
 scene.environment = envTex; scene.environmentIntensity = 0.4;

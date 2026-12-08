@@ -12,9 +12,9 @@ def main(tl_rel, out, fps=30, chunk_s=10):
     per = chunk_s * fps; chunks = [(i, min(n, i + per)) for i in range(0, n, per)]
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
-        pg = b.new_page(viewport={"width": 1920, "height": 1080})
+        V = T.get("vertical"); pg = b.new_page(viewport={"width": 1080, "height": 1920} if V else {"width": 1920, "height": 1080})
         pg.on("pageerror", lambda e: print("pageerror:", e, flush=True))
-        pg.goto(f"http://127.0.0.1:{port}/scene.html?t={tl_rel}"); pg.wait_for_function("window.READY===true", timeout=120000)
+        pg.goto(f"http://127.0.0.1:{port}/scene.html?t={tl_rel}" + ("&v=1" if V else "")); pg.wait_for_function("window.READY===true", timeout=120000)
         t0 = time.time()
         for ci, (a, z) in enumerate(chunks):
             f = os.path.join(work, f"c{ci:04d}.mp4")

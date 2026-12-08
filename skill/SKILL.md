@@ -1,6 +1,6 @@
 ---
 name: honeyhum-daily
-description: Make the daily HoneyHum nursery-rhyme YouTube video for free - 2 new 3D sing-along songs (classic public-domain rhymes or originals) added to the song library, then a ~30-minute compilation with chapters and thumbnail, hosted on the honeyhum-media GitHub repo and scheduled on YouTube through Uplika. Use for the daily scheduled run or when the owner asks for new HoneyHum songs or videos.
+description: Make the daily HoneyHum nursery-rhyme YouTube uploads for free - 2 new 3D sing-along songs (classic public-domain rhymes or originals) added to the song library, a vertical Short of each, and a ~30-minute compilation with chapters and thumbnail, hosted on the honeyhum-media GitHub repo and scheduled on YouTube through Uplika. Use for the daily scheduled run or when the owner asks for new HoneyHum songs or videos.
 ---
 
 # HoneyHum daily nursery-rhyme video
@@ -9,8 +9,10 @@ Channel: **HoneyHum** (new kids' channel, CoComelon-style). Original recurring f
 of hair), big sister **Posy** (pink dress, pigtails), **Mummy**, **Daddy** and puppy **Biscuit**, plus a friendly
 **Star** and farm animals. Audience: babies to 5-year-olds. Every video is **made for kids**.
 
-Every day: **2 new songs** go into the library, and one **~30-minute compilation** (today's 2 new songs first, then
-library favourites) is published. Before the library holds 28 minutes of songs (the first days), see "Bootstrap".
+Every day: **2 new songs** go into the library, **3 vertical Shorts** are published (one per new song + one from an
+older song that has no Short yet; if none is left, a third new song's or the most-watched song's), and one
+**~30-minute compilation** (today's 2 new songs first, then library favourites). Publish times (Europe/Amsterdam):
+Shorts 10:30, 13:30, 18:30; compilation 15:30. Before the library holds 28 minutes of songs, see "Bootstrap".
 
 Rules
 - Everything is made for free in this workspace with the bundled engine (three.js 3D render, Kokoro voice, Praat
@@ -25,8 +27,8 @@ Rules
 - Keep a task list.
 
 ## 0. Is there anything to do?
-Publish day = today (Europe/Amsterdam), publish time 15:30. If Uplika `list_posts` (status scheduled,published;
-since today) already shows a HoneyHum YouTube post for today, or `https://raw.githubusercontent.com/ShubhanshuJaiswal/honeyhum-media/daily/manifest.json`
+Publish day = today (Europe/Amsterdam). If Uplika `list_posts` (status scheduled,published; since today) already
+shows today's HoneyHum YouTube posts, or `https://raw.githubusercontent.com/ShubhanshuJaiswal/honeyhum-media/daily/manifest.json`
 already has today's date, stop and tell the owner in one line.
 
 ## 1. Set up (about 5 minutes)
@@ -129,6 +131,15 @@ Run the two songs one after the other (not in parallel: 2 CPU cores). Poll with 
 minutes from the foreground (a foreground command may wait up to 10 minutes). Rerunning resumes from finished parts.
 Output: library/<id>.mp4 (1080p30, AAC) + library/<id>.json.
 
+Then the Shorts (about 15-25 min each), one after the other:
+```bash
+cd /home/claude/hh/engine && python3 make_short.py ../songs/<id>.json /home/claude/hh/shorts   # -> shorts/<id>-short.mp4, 30-58 s, 1080x1920
+```
+It keeps the song's first section (and later sections only if they fit whole), with a 1-bar intro, the title card and
+a short outro. Check 4 stills of each Short (`shoot.py "scene.html?t=data/<id>-short.json&v=1" ...`): nobody cut off
+at the frame edge, lyric pill readable, nothing outside the set. For a backlog song, its spec is in songs/ on main.
+Mark `"short": true` for that song in library.json.
+
 Then the compilation. Choose songs: today's 2 new songs first, then library songs by oldest `last_used` (never the
 same order as yesterday), until 30:00-33:00 in total. Write /home/claude/hh/plan.json:
 ```json
@@ -148,8 +159,8 @@ uppercase lines from the lead song, never the full title.
 Check: duration 28-35 min, size under 95 MB, thumb.jpg under 2 MB, a contact sheet of ~10 frames across the compilation, the thumbnail.
 
 ### Bootstrap (library under 28 minutes)
-On the first days render up to 3 new songs per run (start with `baa-baa-black-sheep` if it is not in the library
-yet; `twinkle-star` already is), upload them to `library`, and skip the compilation and the YouTube post. Send the owner the new songs (step 7b
+On the first days render the 2 new songs and the 3 Shorts as usual (start with `baa-baa-black-sheep` if it is not in
+the library yet; `twinkle-star` is already there and has no Short), publish the Shorts, and skip the compilation. Send the owner the new songs (step 7b
 style, one at most if large) and say how many minutes the library has and when the first compilation will go out.
 
 ## 5. Host on GitHub
@@ -169,7 +180,7 @@ Keep at most 60 songs: when over, `git rm --sparse` the songs with the oldest `l
 Daily branch (orphan, replaced):
 ```bash
 rm -rf /tmp/hhday && mkdir /tmp/hhday && cd /tmp/hhday && git init -q -b daily
-cp /home/claude/hh/out/compilation.mp4 /home/claude/hh/out/thumb.jpg /home/claude/hh/out/manifest.json . && git add -A
+cp /home/claude/hh/out/compilation.mp4 /home/claude/hh/out/thumb.jpg /home/claude/hh/out/manifest.json . 2>/dev/null; cp /home/claude/hh/shorts/*-short.mp4 . && git add -A
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "HoneyHum YYYY-MM-DD" && git push -f https://github.com/ShubhanshuJaiswal/honeyhum-media HEAD:daily
 curl -sI https://raw.githubusercontent.com/ShubhanshuJaiswal/honeyhum-media/daily/compilation.mp4 | grep -iE "^HTTP|content-length"   # expect 200 and the file size
 ```
@@ -199,10 +210,18 @@ Metricool for HoneyHum (Metricool belongs to TinyBlockWorld, blogId 8640985).
    channel is not verified yet: publish again without thumbnailMediaId and tell the owner to verify the channel at
    youtube.com/verify (also needed for videos over 15 minutes). On any error call `get_help` with the code, and if it
    cannot be fixed in the run, go to 7b.
-4. Never schedule a second post for the same day; on a rerun check `list_posts` first.
+4. Shorts: for each `<id>-short.mp4`, `media_from_url` with `https://raw.githubusercontent.com/ShubhanshuJaiswal/honeyhum-media/daily/<id>-short.mp4`
+   (aiGenerated false), then `publish` with scheduledAt today 10:30 / 13:30 / 18:30 (+01:00 winter, +02:00 summer)
+   and `{"youtube": {"title": "<Song Title> | Sing Along #Shorts", "privacyStatus": "public", "madeForKids": true,
+   "categoryId": "27", "tags": [...5-8], "containsSyntheticMedia": false}}` (no thumbnail: YouTube ignores it on
+   Shorts). Description: one friendly line about the song, "Full songs every day on HoneyHum!", 3 hashtags incl.
+   #shorts #nurseryrhymes. If a slot time has already passed, use the next free hour.
+5. Uplika allows 5 YouTube posts a day: 3 Shorts + 1 compilation. Never schedule twice for the same slot; on a
+   rerun check `list_posts` first.
 
 ## 7. Tell the owner
-`SendUserMessage`: today's title and publish time, the 2 new songs (classic/original, sets), library size in songs and
+`SendUserMessage`: today's compilation title and time (or "bootstrap: no compilation yet"), the 3 Shorts with
+their times, the 2 new songs (classic/original, sets), library size in songs and
 minutes, anything decided or fixed, anything that failed. `SendUserFile` (proactive): thumb.jpg and one new song
 (the smaller one) so he can spot-check. He can change or cancel the post in Uplika (https://uplika.com/dashboard) before 15:30.
 

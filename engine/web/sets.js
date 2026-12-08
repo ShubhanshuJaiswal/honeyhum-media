@@ -56,13 +56,15 @@ const LIGHT = {
 export const SETS = {
   bedroom(time = 'night') {
     reseed(11); const G = grp(scene);
-    const W = 9, D = 7, Hh = 4.2;
+    const W = 13, D = 7, Hh = 6.5;
     mesh(new THREE.PlaneGeometry(W, D), new THREE.MeshStandardMaterial({ map: planks('#d9a46a', '#b98550'), roughness: .7 }), G, [0, 0, 0], 1, [-Math.PI / 2, 0, 0]);
-    const wall = new THREE.MeshStandardMaterial({ map: wallpaper(time === 'night' ? '#8fb3ff' : '#bfe0ff', time === 'night' ? '#ffe9a8' : '#ffffff'), roughness: .9 });
+    const wall = new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, map: wallpaper(time === 'night' ? '#8fb3ff' : '#bfe0ff', time === 'night' ? '#ffe9a8' : '#ffffff'), roughness: .9 });
     mesh(new THREE.PlaneGeometry(W, Hh), wall, G, [0, Hh / 2, -D / 2]);
-    mesh(new THREE.PlaneGeometry(D, Hh), wall, G, [-W / 2, Hh / 2, 0], 1, [0, Math.PI / 2, 0]);
-    mesh(new THREE.PlaneGeometry(D, Hh), wall, G, [W / 2, Hh / 2, 0], 1, [0, -Math.PI / 2, 0]);
+    mesh(new THREE.PlaneGeometry(D + 10, Hh), wall, G, [-W / 2, Hh / 2, 5 - D / 2 + 1.5], 1, [0, Math.PI / 2, 0]);
+    mesh(new THREE.PlaneGeometry(D + 10, Hh), wall, G, [W / 2, Hh / 2, 5 - D / 2 + 1.5], 1, [0, -Math.PI / 2, 0]);
     mesh(GEO.box, M(0xffffff, .6), G, [0, .1, -D / 2 + .03], [W, .2, .06]);
+    mesh(new THREE.PlaneGeometry(W, D + 10), M(0xfff6e8, .9), G, [0, Hh, 0], 1, [Math.PI / 2, 0, 0]).castShadow = false;
+    mesh(new THREE.PlaneGeometry(W, D + 10), new THREE.MeshStandardMaterial({ map: planks('#d9a46a', '#b98550'), roughness: .7 }), G, [0, -.001, 5], 1, [-Math.PI / 2, 0, 0]);
     // window with night sky + moon
     const win = grp(G, [-1.6, 2.3, -D / 2 + .02]);
     mesh(roundBox(2.2, 1.7, .12, .12), M(0xffffff, .5), win, [0, 0, 0]);

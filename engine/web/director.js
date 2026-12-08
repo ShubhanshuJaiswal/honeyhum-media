@@ -1,5 +1,5 @@
 // Director: timeline -> sets, actors, actions, camera shots, karaoke overlay. window.renderFrame(t).
-import { THREE, scene, camera, composer, grade, clamp, lerp, ease, pop, V3 } from './core.js';
+import { THREE, scene, camera, composer, grade, clamp, lerp, ease, pop, V3, VERT } from './core.js';
 import { makeFamily, starChar, animal, applyPose } from './cast.js';
 import { SETS } from './sets.js';
 import { ACTIONS } from './actions.js';
@@ -110,9 +110,11 @@ function setCamera(t) {
   const fr = shotFrames(spec, si, t0, t1); const u = ease((t - t0) / Math.max(.1, t1 - t0));
   if (fr.orbit) { const present = Object.values(cur.place); const cx = present.reduce((a, p) => a + p.x, 0) / present.length, cz = present.reduce((a, p) => a + p.z, 0) / present.length;
     Object.keys(cur.place).forEach(k => A[k].root.visible = true);
-    const a = lerp(-.6, .6, u), r = 5.2, cy = present.reduce((a, p) => a + p.y, 0) / present.length;
+    const a = lerp(-.6, .6, u), r = VERT ? 8.5 : 5.2, cy = present.reduce((a, p) => a + p.y, 0) / present.length;
     camera.position.set(cx + Math.sin(a) * r, cy + 1.2, cz + Math.cos(a) * r); camera.lookAt(cx, cy + .8, cz); return; }
-  camera.position.lerpVectors(V3(fr.p0), V3(fr.p1), u); const look = new THREE.Vector3().lerpVectors(V3(fr.l0), V3(fr.l1), u); camera.lookAt(look);
+  camera.position.lerpVectors(V3(fr.p0), V3(fr.p1), u); const look = new THREE.Vector3().lerpVectors(V3(fr.l0), V3(fr.l1), u);
+  if (VERT) { const k = { close: 1.15, medium: 1.25, low: 1.2, two: 1.45 }[kindNow] || 1.3; camera.position.sub(look).multiplyScalar(k).add(look); camera.position.y = Math.max(camera.position.y, .5); look.y -= .12; }
+  camera.lookAt(look);
   // hide anyone standing between the camera and the subject
   const dir = look.clone().sub(camera.position); const dl = dir.length(); dir.normalize();
   Object.keys(cur.place).forEach(k => { const P = cur.place[k]; const hp = new THREE.Vector3(P.x, P.y + (restHead[k] || 1) * .6, P.z);

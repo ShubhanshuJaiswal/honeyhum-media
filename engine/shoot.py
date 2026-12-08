@@ -8,7 +8,7 @@ threading.Thread(target=srv.serve_forever,daemon=True).start()
 page,out=sys.argv[1],sys.argv[2]; cmds=sys.argv[3:]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path="/usr/bin/google-chrome",args=["--use-angle=swiftshader","--enable-unsafe-swiftshader","--ignore-gpu-blocklist"])
-    pg=b.new_page(viewport={"width":1920,"height":1080})
+    V="v=1" in page; pg=b.new_page(viewport={"width":1080,"height":1920} if V else {"width":1920,"height":1080})
     pg.on("pageerror",lambda e:print("pageerror:",e))
     pg.on("console",lambda m:print("console:",m.text) if m.type=="error" else None)
     pg.goto(f"http://127.0.0.1:{port}/{page}"); pg.wait_for_function("window.READY===true",timeout=90000)

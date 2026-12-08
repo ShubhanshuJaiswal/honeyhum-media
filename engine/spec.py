@@ -34,7 +34,7 @@ def build(spec):
     T = {"id": spec["id"], "title": spec["title"], "bpm": bpm, "beat": beat, "bar": bar, "meter": bar_beats,
          "intro_end": t, "sections": [], "lines": [], "melody": [], "chords": [], "set": spec.get("set", "park"),
          "cast": spec.get("cast", ["baby", "sis", "mom", "dad", "pup"]), "arrangement": spec.get("arrangement", {}),
-         "theme": spec.get("theme", {}), "events": []}
+         "theme": spec.get("theme", {}), "events": [], "vertical": bool(spec.get("vertical", False))}
     intro_ch = spec.get("intro_chords", "C:%d G:%d" % (bar_beats * spec.get("intro_bars", 2) // 2, bar_beats * spec.get("intro_bars", 2) // 2))
     ct = 0.0
     for name, b in parse_tokens(intro_ch):
