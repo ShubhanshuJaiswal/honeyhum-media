@@ -1,3 +1,17 @@
 {
- "days": []
+ "days": [
+  {
+   "date": "2026-12-08",
+   "title": null,
+   "songs": [],
+   "new": [],
+   "shorts": [
+    {
+     "id": "twinkle-star-short",
+     "youtube": "https://www.youtube.com/watch?v=YAbGbQYd4hI",
+     "published": "2026-12-08T08:18+01:00"
+    }
+   ]
+  }
+ ]
 }
