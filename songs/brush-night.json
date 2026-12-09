@@ -1,0 +1,141 @@
+{
+ "id": "brush-night",
+ "title": "Brush Your Teeth With Pip (Bedtime)",
+ "kind": "original",
+ "tags": [
+  "brush your teeth song",
+  "tooth brushing song for kids",
+  "nursery rhymes",
+  "toddler songs",
+  "morning routine"
+ ],
+ "bpm": 92,
+ "transpose": 0,
+ "set": "bedroom",
+ "time": "day",
+ "cast": [
+  "baby",
+  "sis",
+  "mom",
+  "dad",
+  "pup"
+ ],
+ "arrangement": {
+  "melody": "xylophone",
+  "melody2": null,
+  "chords": "guitar",
+  "chord_style": "bounce",
+  "bass": "acoustic_bass",
+  "drums": "soft",
+  "pad": null
+ },
+ "intro_bars": 2,
+ "intro_chords": "C:4 G:4",
+ "outro_bars": 2,
+ "outro_chords": "C:8",
+ "outro_text": "Clean teeth, big smiles!",
+ "thumb_t": 12.0,
+ "sections": [
+  {
+   "name": "Verse 2",
+   "set": "bedroom",
+   "time": "night",
+   "lines": [
+    {
+     "lyric": "Pip is brush-ing, Pip is brush-ing,",
+     "notes": "C4:1 D4:1 E4:1 C4:1 C4:1 D4:1 E4:1 C4:1",
+     "chords": "C:8",
+     "singer": "sis",
+     "shot": "medium:sis",
+     "do": {
+      "baby": "brush",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Pos-y helps, Pos-y helps,",
+     "notes": "E4:1 F4:1 G4:2 E4:1 F4:1 G4:2",
+     "chords": "C:4 G:4",
+     "singer": "baby",
+     "shot": "two:baby,sis",
+     "do": {
+      "sis": "point",
+      "baby": "nod",
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "Mum-my sings, Dad-dy hums, Bis-cuit wags his tail, woof!",
+     "notes": "G4:.5 A4:.5 G4:.5 F4:.5 E4:1 C4:1 G4:.5 A4:.5 G4:.5 F4:.5 E4:1 C4:1",
+     "chords": "C:4 G:4",
+     "singer": "mom+dad",
+     "shot": "wide",
+     "do": {
+      "mom": "brush",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Sweet dreams now, sweet dreams now!",
+     "notes": "E4:1 D4:1 C4:2 E4:1 D4:1 C4:2",
+     "chords": "F:4 C:4",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "cheer"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Final Verse",
+   "set": "bedroom",
+   "time": "day",
+   "lines": [
+    {
+     "lyric": "Brush-ing, brush-ing, brush-ing, brush-ing,",
+     "notes": "C4:1 D4:1 E4:1 C4:1 C4:1 D4:1 E4:1 C4:1",
+     "chords": "C:8",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "baby": "brush",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Up and down, up and down,",
+     "notes": "E4:1 F4:1 G4:2 E4:1 F4:1 G4:2",
+     "chords": "C:4 G:4",
+     "singer": "all",
+     "shot": "medium:baby",
+     "do": {
+      "sis": "point",
+      "baby": "nod",
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "Front and back, side to side, Shi-ny teeth, shi-ny teeth,",
+     "notes": "G4:.5 A4:.5 G4:.5 F4:.5 E4:1 C4:1 G4:.5 A4:.5 G4:.5 F4:.5 E4:1 C4:1",
+     "chords": "C:4 G:4",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Squeak-y clean, squeak-y clean!",
+     "notes": "E4:1 D4:1 C4:2 E4:1 D4:1 C4:2",
+     "chords": "F:4 C:4",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "cheer"
+     }
+    }
+   ]
+  }
+ ]
+}

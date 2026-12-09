@@ -12,6 +12,32 @@
      "published": "2026-12-08T08:18+01:00"
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": null,
+   "songs": [],
+   "new": [
+    "brush-your-teeth",
+    "baa-baa-black-sheep"
+   ],
+   "shorts": [
+    {
+     "id": "brush-your-teeth-short",
+     "scheduled": "2026-12-09T10:30+01:00",
+     "post": "post_52e1af496177d8a6"
+    },
+    {
+     "id": "baa-baa-black-sheep-short",
+     "scheduled": "2026-12-09T13:30+01:00",
+     "post": "post_a47075a40b428b9a"
+    },
+    {
+     "id": "brush-night-short",
+     "scheduled": "2026-12-09T18:30+01:00",
+     "post": "post_533d9dbe67e1d2e8"
+    }
+   ]
   }
  ]
 }
