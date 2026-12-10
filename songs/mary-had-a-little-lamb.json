@@ -1,0 +1,324 @@
+{
+ "id": "mary-had-a-little-lamb",
+ "title": "Mary Had a Little Lamb",
+ "kind": "classic",
+ "tags": [
+  "mary had a little lamb",
+  "lamb",
+  "nursery rhymes",
+  "kids songs"
+ ],
+ "bpm": 100,
+ "set": "park",
+ "time": "day",
+ "cast": [
+  "baby",
+  "sis",
+  "mom",
+  "dad",
+  "pup",
+  "sheep"
+ ],
+ "arrangement": {
+  "melody": "glock",
+  "melody2": "flute",
+  "chords": "guitar",
+  "chord_style": "bounce",
+  "bass": "acoustic_bass",
+  "drums": "soft",
+  "pad": null
+ },
+ "intro_bars": 2,
+ "intro_chords": "C:4 G:4",
+ "outro_bars": 2,
+ "outro_chords": "C:8",
+ "outro_text": "Bye bye, little lamb!",
+ "thumb_t": 9.0,
+ "sections": [
+  {
+   "name": "Verse 1",
+   "lines": [
+    {
+     "lyric": "Ma-ry had a lit-tle lamb,",
+     "notes": "E4:1 D4:1 C4:1 D4:1 E4:1 E4:1 E4:2",
+     "chords": "C:8",
+     "singer": "baby",
+     "shot": "wide",
+     "do": {
+      "baby": "point",
+      "sheep": "wag"
+     }
+    },
+    {
+     "lyric": "Lit-tle lamb, lit-tle lamb,",
+     "notes": "D4:1 D4:1 D4:2 E4:1 G4:1 G4:2",
+     "chords": "G:4 C:4",
+     "singer": "sis",
+     "shot": "medium:sheep",
+     "do": {
+      "sheep": "jump",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Ma-ry had a lit-tle lamb,",
+     "notes": "E4:1 D4:1 C4:1 D4:1 E4:1 E4:1 E4:2",
+     "chords": "C:8",
+     "singer": "mom",
+     "shot": "two:baby,sheep",
+     "do": {
+      "baby": "hug",
+      "sis": "clap"
+     }
+    },
+    {
+     "lyric": "Its fleece was white as snow.",
+     "notes": "E4:1 D4:1 D4:1 E4:1 D4:1 C4:3",
+     "chords": "G:4 C:4",
+     "singer": "dad",
+     "shot": "close:sheep",
+     "do": {
+      "sheep": "wag",
+      "*": "nod"
+     }
+    }
+   ],
+   "place": {
+    "sheep": [
+     -0.9,
+     1.3,
+     0.3
+    ],
+    "baby": [
+     0.1,
+     0.5,
+     0.2
+    ],
+    "pup": [
+     1.3,
+     1.4,
+     -0.4
+    ]
+   }
+  },
+  {
+   "name": "Verse 2",
+   "lines": [
+    {
+     "lyric": "Ev-ry-where that Ma-ry went,",
+     "notes": "E4:1 D4:1 C4:1 D4:1 E4:1 E4:1 E4:2",
+     "chords": "C:8",
+     "singer": "sis",
+     "shot": "medium:sis",
+     "do": {
+      "sis": "march",
+      "sheep": "jump"
+     }
+    },
+    {
+     "lyric": "Ma-ry went, Ma-ry went,",
+     "notes": "D4:1 D4:1 D4:2 E4:1 G4:1 G4:2",
+     "chords": "G:4 C:4",
+     "singer": "sis",
+     "shot": "low:sheep",
+     "do": {
+      "*": "march"
+     }
+    },
+    {
+     "lyric": "Ev-ry-where that Ma-ry went,",
+     "notes": "E4:1 D4:1 C4:1 D4:1 E4:1 E4:1 E4:2",
+     "chords": "C:8",
+     "singer": "baby",
+     "shot": "two:sis,sheep",
+     "do": {
+      "baby": "tiptoe",
+      "sheep": "wag"
+     }
+    },
+    {
+     "lyric": "The lamb was sure to go.",
+     "notes": "E4:1 D4:1 D4:1 E4:1 D4:1 C4:3",
+     "chords": "G:4 C:4",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    }
+   ],
+   "time": "day",
+   "place": {
+    "sheep": [
+     -0.9,
+     1.3,
+     0.3
+    ],
+    "baby": [
+     0.1,
+     0.5,
+     0.2
+    ],
+    "pup": [
+     1.3,
+     1.4,
+     -0.4
+    ]
+   }
+  },
+  {
+   "name": "Verse 3",
+   "lines": [
+    {
+     "lyric": "Pip and Po-sy love the lamb,",
+     "notes": "E4:1 D4:1 C4:1 D4:1 E4:1 E4:1 E4:2",
+     "chords": "C:8",
+     "singer": "baby+sis",
+     "shot": "two:baby,sis",
+     "do": {
+      "baby": "hug",
+      "sis": "hug",
+      "sheep": "wag"
+     }
+    },
+    {
+     "lyric": "Lit-tle lamb, lit-tle lamb,",
+     "notes": "D4:1 D4:1 D4:2 E4:1 G4:1 G4:2",
+     "chords": "G:4 C:4",
+     "singer": "mom",
+     "shot": "medium:mom",
+     "do": {
+      "mom": "wave",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Pip and Po-sy love the lamb,",
+     "notes": "E4:1 D4:1 C4:1 D4:1 E4:1 E4:1 E4:2",
+     "chords": "C:8",
+     "singer": "dad",
+     "shot": "close:dad",
+     "do": {
+      "dad": "nod",
+      "pup": "wag"
+     }
+    },
+    {
+     "lyric": "Its fleece is warm and soft.",
+     "notes": "E4:1 D4:1 D4:1 E4:1 D4:1 C4:3",
+     "chords": "G:4 C:4",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "cheer"
+     }
+    }
+   ],
+   "place": {
+    "sheep": [
+     -0.9,
+     1.3,
+     0.3
+    ],
+    "baby": [
+     0.1,
+     0.5,
+     0.2
+    ],
+    "pup": [
+     1.3,
+     1.4,
+     -0.4
+    ]
+   }
+  },
+  {
+   "name": "Lamb Dance",
+   "place": {
+    "sheep": [
+     -0.9,
+     1.3,
+     0.3
+    ],
+    "baby": [
+     0.1,
+     0.5,
+     0.2
+    ],
+    "pup": [
+     1.3,
+     1.4,
+     -0.4
+    ]
+   },
+   "instrumental": "C:4 G:4 C:4 G:4",
+   "melody": "E5:1 D5:1 C5:1 D5:1 E5:1 E5:1 E5:2 D5:1 D5:1 D5:2 E5:1 G5:1 G5:2 E5:1 D5:1 C5:1 D5:1 E5:1 E5:1 E5:1 E5:1 D5:1 D5:1 E5:1 D5:1 C5:4",
+   "shot": "orbit",
+   "do": {
+    "*": "dance"
+   }
+  },
+  {
+   "name": "Everybody Sing",
+   "lines": [
+    {
+     "lyric": "Ma-ry had a lit-tle lamb,",
+     "notes": "E4:1 D4:1 C4:1 D4:1 E4:1 E4:1 E4:2",
+     "chords": "C:8",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Lit-tle lamb, lit-tle lamb,",
+     "notes": "D4:1 D4:1 D4:2 E4:1 G4:1 G4:2",
+     "chords": "G:4 C:4",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "jump"
+     }
+    },
+    {
+     "lyric": "Ma-ry had a lit-tle lamb,",
+     "notes": "E4:1 D4:1 C4:1 D4:1 E4:1 E4:1 E4:2",
+     "chords": "C:8",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "Its fleece was white as snow!",
+     "notes": "E4:1 D4:1 D4:1 E4:1 D4:1 C4:3",
+     "chords": "G:4 C:4",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "cheer"
+     }
+    }
+   ],
+   "place": {
+    "sheep": [
+     -0.9,
+     1.3,
+     0.3
+    ],
+    "baby": [
+     0.1,
+     0.5,
+     0.2
+    ],
+    "pup": [
+     1.3,
+     1.4,
+     -0.4
+    ]
+   }
+  }
+ ]
+}

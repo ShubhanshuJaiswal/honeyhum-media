@@ -1,0 +1,179 @@
+{
+ "id": "hot-cross-buns",
+ "title": "Hot Cross Buns",
+ "kind": "classic",
+ "tags": [
+  "hot cross buns",
+  "nursery rhymes",
+  "kids songs",
+  "baby songs"
+ ],
+ "bpm": 112,
+ "set": "park",
+ "time": "day",
+ "cast": [
+  "baby",
+  "sis",
+  "mom",
+  "dad",
+  "pup"
+ ],
+ "arrangement": {
+  "melody": "recorder",
+  "melody2": null,
+  "chords": "banjo",
+  "chord_style": "bounce",
+  "bass": "tuba",
+  "drums": "march",
+  "pad": null
+ },
+ "intro_bars": 2,
+ "intro_chords": "C:4 G:4",
+ "outro_bars": 2,
+ "outro_chords": "C:8",
+ "outro_text": "Yum yum yum!",
+ "thumb_t": 6.0,
+ "sections": [
+  {
+   "name": "Verse 1",
+   "lines": [
+    {
+     "lyric": "Hot cross buns!",
+     "notes": "E4:1 D4:1 C4:2",
+     "chords": "C:4",
+     "singer": "mom",
+     "shot": "medium:mom",
+     "do": {
+      "mom": "wave",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Hot cross buns!",
+     "notes": "E4:1 D4:1 C4:2",
+     "chords": "C:4",
+     "singer": "mom",
+     "shot": "wide",
+     "do": {
+      "baby": "clap",
+      "*": "nod"
+     }
+    },
+    {
+     "lyric": "One a pen-ny, two a pen-ny,",
+     "notes": "C4:.5 C4:.5 C4:.5 C4:.5 D4:.5 D4:.5 D4:.5 D4:.5",
+     "chords": "C:2 G:2",
+     "singer": "dad",
+     "shot": "medium:dad",
+     "do": {
+      "dad": "nod",
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "Hot cross buns!",
+     "notes": "E4:1 D4:1 C4:2",
+     "chords": "G:2 C:2",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "cheer"
+     }
+    }
+   ],
+   "time": "day"
+  },
+  {
+   "name": "Verse 2",
+   "lines": [
+    {
+     "lyric": "Warm and sweet!",
+     "notes": "E4:1 D4:1 C4:2",
+     "chords": "C:4",
+     "singer": "baby",
+     "shot": "close:baby",
+     "do": {
+      "baby": "eat"
+     }
+    },
+    {
+     "lyric": "Warm and sweet!",
+     "notes": "E4:1 D4:1 C4:2",
+     "chords": "C:4",
+     "singer": "sis",
+     "shot": "close:sis",
+     "do": {
+      "sis": "eat"
+     }
+    },
+    {
+     "lyric": "Yum yum yum yum, yum yum yum yum,",
+     "notes": "C4:.5 C4:.5 C4:.5 C4:.5 D4:.5 D4:.5 D4:.5 D4:.5",
+     "chords": "C:2 G:2",
+     "singer": "baby+sis",
+     "shot": "two:baby,sis",
+     "do": {
+      "baby": "jump",
+      "sis": "jump",
+      "pup": "wag"
+     }
+    },
+    {
+     "lyric": "Warm and sweet!",
+     "notes": "E4:1 D4:1 C4:2",
+     "chords": "G:2 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Verse 3",
+   "lines": [
+    {
+     "lyric": "Hot cross buns!",
+     "notes": "E4:1 D4:1 C4:2",
+     "chords": "C:4",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Hot cross buns!",
+     "notes": "E4:1 D4:1 C4:2",
+     "chords": "C:4",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "One a pen-ny, two a pen-ny,",
+     "notes": "C4:.5 C4:.5 C4:.5 C4:.5 D4:.5 D4:.5 D4:.5 D4:.5",
+     "chords": "C:2 G:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "jump"
+     }
+    },
+    {
+     "lyric": "Hot cross buns!",
+     "notes": "E4:1 D4:1 C4:2",
+     "chords": "G:2 C:2",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "cheer"
+     }
+    }
+   ]
+  }
+ ]
+}

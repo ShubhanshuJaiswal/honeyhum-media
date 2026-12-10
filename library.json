@@ -38,5 +38,44 @@
   "last_used": null,
   "short": true,
   "short_published": "2026-12-09"
+ },
+ {
+  "id": "mary-had-a-little-lamb",
+  "title": "Mary Had a Little Lamb",
+  "duration": 96.6,
+  "kind": "classic",
+  "sets": [
+   "park"
+  ],
+  "added": "2026-12-10",
+  "last_used": null,
+  "short": true,
+  "short_scheduled": "2026-12-10"
+ },
+ {
+  "id": "share-with-me",
+  "title": "Sharing Is Caring Song",
+  "duration": 80.6,
+  "kind": "original",
+  "sets": [
+   "park"
+  ],
+  "added": "2026-12-10",
+  "last_used": null,
+  "short": true,
+  "short_scheduled": "2026-12-10"
+ },
+ {
+  "id": "hot-cross-buns",
+  "title": "Hot Cross Buns",
+  "duration": 34.9,
+  "kind": "classic",
+  "sets": [
+   "park"
+  ],
+  "added": "2026-12-10",
+  "last_used": null,
+  "short": true,
+  "short_scheduled": "2026-12-10"
  }
 ]

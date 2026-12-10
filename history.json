@@ -38,6 +38,33 @@
      "post": "post_533d9dbe67e1d2e8"
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": null,
+   "songs": [],
+   "new": [
+    "mary-had-a-little-lamb",
+    "share-with-me",
+    "hot-cross-buns"
+   ],
+   "shorts": [
+    {
+     "id": "mary-had-a-little-lamb-short",
+     "scheduled": "2026-12-10T10:30+01:00",
+     "post": "post_9bbb1c32f9d2f3c7"
+    },
+    {
+     "id": "share-with-me-short",
+     "scheduled": "2026-12-10T13:30+01:00",
+     "post": "post_9472a64b4aa0c906"
+    },
+    {
+     "id": "hot-cross-buns-short",
+     "scheduled": "2026-12-10T18:30+01:00",
+     "post": "post_f0fa1d138b288888"
+    }
+   ]
   }
  ]
 }
