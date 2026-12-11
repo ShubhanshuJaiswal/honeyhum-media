@@ -77,5 +77,29 @@
   "last_used": null,
   "short": true,
   "short_scheduled": "2026-12-10"
+ },
+ {
+  "id": "row-your-boat",
+  "title": "Row Row Row Your Boat",
+  "duration": 120.6,
+  "kind": "classic",
+  "sets": [
+   "sky"
+  ],
+  "added": "2026-12-11",
+  "last_used": null,
+  "short": true
+ },
+ {
+  "id": "wash-your-hands",
+  "title": "Wash Your Hands Song",
+  "duration": 139.8,
+  "kind": "original",
+  "sets": [
+   "bedroom"
+  ],
+  "added": "2026-12-11",
+  "last_used": null,
+  "short": true
  }
 ]

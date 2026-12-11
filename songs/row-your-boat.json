@@ -1,0 +1,317 @@
+{
+ "id": "row-your-boat",
+ "title": "Row Row Row Your Boat",
+ "kind": "classic",
+ "tags": [
+  "row row row your boat",
+  "nursery rhymes",
+  "kids songs",
+  "bedtime songs",
+  "toddler songs"
+ ],
+ "bpm": 92,
+ "set": "sky",
+ "time": "night",
+ "cast": [
+  "baby",
+  "sis",
+  "mom",
+  "dad",
+  "pup",
+  "star"
+ ],
+ "arrangement": {
+  "melody": "celesta",
+  "melody2": "flute",
+  "chords": "harp",
+  "chord_style": "arp",
+  "bass": "acoustic_bass",
+  "drums": "lullaby",
+  "pad": "slow_strings"
+ },
+ "intro_bars": 2,
+ "intro_chords": "C:4 G:4",
+ "outro_bars": 2,
+ "outro_chords": "C:8",
+ "outro_text": "Sweet dreams!",
+ "thumb_t": 9.0,
+ "sections": [
+  {
+   "name": "Verse 1",
+   "time": "night",
+   "lines": [
+    {
+     "lyric": "Row, row, row your boat,",
+     "notes": "C4:1 C4:1 C4:1.5 D4:.5 E4:2",
+     "chords": "C:6",
+     "singer": "baby",
+     "shot": "wide",
+     "do": {
+      "baby": "row",
+      "sis": "row",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Row, row, row your boat,",
+     "notes": "C4:1 C4:1 C4:1.5 D4:.5 E4:2",
+     "chords": "C:6",
+     "singer": "baby",
+     "shot": "close:baby",
+     "do": {
+      "baby": "row"
+     }
+    },
+    {
+     "lyric": "Gent-ly down the stream,",
+     "notes": "E4:1.5 D4:.5 E4:1.5 F4:.5 G4:2",
+     "chords": "C:3 G:3",
+     "singer": "sis",
+     "shot": "medium:sis",
+     "do": {
+      "sis": "sway",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Gent-ly down the stream,",
+     "notes": "E4:1.5 D4:.5 E4:1.5 F4:.5 G4:2",
+     "chords": "C:3 G:3",
+     "singer": "mom",
+     "shot": "two:mom,dad",
+     "do": {
+      "mom": "nod",
+      "dad": "sway"
+     }
+    },
+    {
+     "lyric": "Mer-ri-ly, mer-ri-ly, mer-ri-ly, mer-ri-ly,",
+     "notes": "G4:.5 G4:.5 G4:.5 E4:.5 E4:.5 E4:.5 D4:.5 D4:.5 D4:.5 C4:.5 C4:.5 C4:.5",
+     "chords": "C:3 G:3",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Mer-ri-ly, mer-ri-ly, mer-ri-ly, mer-ri-ly,",
+     "notes": "G4:.5 G4:.5 G4:.5 E4:.5 E4:.5 E4:.5 D4:.5 D4:.5 D4:.5 C4:.5 C4:.5 C4:.5",
+     "chords": "C:3 G:3",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "Life is but a dream.",
+     "notes": "G4:1 F4:.5 E4:1 D4:.5 C4:3",
+     "chords": "G:3 C:3",
+     "singer": "baby+sis",
+     "shot": "two:baby,sis",
+     "do": {
+      "*": "sleep"
+     }
+    },
+    {
+     "lyric": "Life is but a dream.",
+     "notes": "G4:1 F4:.5 E4:1 D4:.5 C4:3",
+     "chords": "G:3 C:3",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "sway"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "time": "night",
+   "lines": [
+    {
+     "lyric": "Row, row, row your boat,",
+     "notes": "C4:1 C4:1 C4:1.5 D4:.5 E4:2",
+     "chords": "C:6",
+     "singer": "sis",
+     "shot": "medium:sis",
+     "do": {
+      "sis": "row",
+      "*": "row"
+     }
+    },
+    {
+     "lyric": "Row, row, row your boat,",
+     "notes": "C4:1 C4:1 C4:1.5 D4:.5 E4:2",
+     "chords": "C:6",
+     "singer": "sis",
+     "shot": "wide",
+     "do": {
+      "*": "row"
+     }
+    },
+    {
+     "lyric": "Gent-ly to the moon,",
+     "notes": "E4:1.5 D4:.5 E4:1.5 F4:.5 G4:2",
+     "chords": "C:3 G:3",
+     "singer": "dad",
+     "shot": "close:dad",
+     "do": {
+      "dad": "point_up",
+      "*": "wonder"
+     }
+    },
+    {
+     "lyric": "Gent-ly to the moon,",
+     "notes": "E4:1.5 D4:.5 E4:1.5 F4:.5 G4:2",
+     "chords": "C:3 G:3",
+     "singer": "dad",
+     "shot": "medium:star",
+     "do": {
+      "star": "sparkle",
+      "*": "wave"
+     }
+    },
+    {
+     "lyric": "Wave hel-lo, wave hel-lo, wave hel-lo, lit-tle star,",
+     "notes": "G4:.5 G4:.5 G4:.5 E4:.5 E4:.5 E4:.5 D4:.5 D4:.5 D4:.5 C4:.5 C4:.5 C4:.5",
+     "chords": "C:3 G:3",
+     "singer": "all",
+     "shot": "medium:star",
+     "do": {
+      "star": "twinkle",
+      "*": "wave"
+     }
+    },
+    {
+     "lyric": "Wave hel-lo, wave hel-lo, wave hel-lo, lit-tle star,",
+     "notes": "G4:.5 G4:.5 G4:.5 E4:.5 E4:.5 E4:.5 D4:.5 D4:.5 D4:.5 C4:.5 C4:.5 C4:.5",
+     "chords": "C:3 G:3",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "wave"
+     }
+    },
+    {
+     "lyric": "Life is but a dream.",
+     "notes": "G4:1 F4:.5 E4:1 D4:.5 C4:3",
+     "chords": "G:3 C:3",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Life is but a dream.",
+     "notes": "G4:1 F4:.5 E4:1 D4:.5 C4:3",
+     "chords": "G:3 C:3",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "hug"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Dream Dance",
+   "instrumental": "C:6 G:6 C:6 G:6",
+   "melody": "G4:.5 G4:.5 G4:.5 E4:.5 E4:.5 E4:.5 D4:.5 D4:.5 D4:.5 C4:.5 C4:.5 C4:.5 G4:.5 G4:.5 G4:.5 E4:.5 E4:.5 E4:.5 D4:.5 D4:.5 D4:.5 C4:.5 C4:.5 C4:.5 C4:1 C4:1 C4:1.5 D4:.5 E4:2 G4:1 F4:.5 E4:1 D4:.5 C4:3",
+   "shot": "orbit",
+   "do": {
+    "*": "dance"
+   }
+  },
+  {
+   "name": "Verse 3",
+   "time": "night",
+   "lines": [
+    {
+     "lyric": "Row, row, row your boat,",
+     "notes": "C4:1 C4:1 C4:1.5 D4:.5 E4:2",
+     "chords": "C:6",
+     "singer": "mom",
+     "shot": "medium:mom",
+     "do": {
+      "mom": "row",
+      "*": "row"
+     }
+    },
+    {
+     "lyric": "Row, row, row your boat,",
+     "notes": "C4:1 C4:1 C4:1.5 D4:.5 E4:2",
+     "chords": "C:6",
+     "singer": "pup",
+     "shot": "close:pup",
+     "do": {
+      "pup": "wag"
+     }
+    },
+    {
+     "lyric": "Gent-ly home to bed,",
+     "notes": "E4:1.5 D4:.5 E4:1.5 F4:.5 G4:2",
+     "chords": "C:3 G:3",
+     "singer": "mom",
+     "shot": "two:baby,mom",
+     "do": {
+      "mom": "hug",
+      "baby": "nod"
+     }
+    },
+    {
+     "lyric": "Gent-ly home to bed,",
+     "notes": "E4:1.5 D4:.5 E4:1.5 F4:.5 G4:2",
+     "chords": "C:3 G:3",
+     "singer": "mom",
+     "shot": "wide",
+     "do": {
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Mer-ri-ly, mer-ri-ly, mer-ri-ly, mer-ri-ly,",
+     "notes": "G4:.5 G4:.5 G4:.5 E4:.5 E4:.5 E4:.5 D4:.5 D4:.5 D4:.5 C4:.5 C4:.5 C4:.5",
+     "chords": "C:3 G:3",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Mer-ri-ly, mer-ri-ly, mer-ri-ly, mer-ri-ly,",
+     "notes": "G4:.5 G4:.5 G4:.5 E4:.5 E4:.5 E4:.5 D4:.5 D4:.5 D4:.5 C4:.5 C4:.5 C4:.5",
+     "chords": "C:3 G:3",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "cheer"
+     }
+    },
+    {
+     "lyric": "Sweet dreams, ev-ery-one.",
+     "notes": "G4:1 F4:.5 E4:1 D4:.5 C4:3",
+     "chords": "G:3 C:3",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "sleep"
+     }
+    },
+    {
+     "lyric": "Sweet dreams, ev-ery-one.",
+     "notes": "G4:1 F4:.5 E4:1 D4:.5 C4:3",
+     "chords": "G:3 C:3",
+     "singer": "all",
+     "shot": "close:baby",
+     "do": {
+      "baby": "sleep"
+     }
+    }
+   ]
+  }
+ ]
+}

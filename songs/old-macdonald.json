@@ -1,0 +1,429 @@
+{
+ "id": "old-macdonald",
+ "title": "Old MacDonald Had a Farm",
+ "kind": "classic",
+ "tags": [
+  "old macdonald had a farm",
+  "farm animals",
+  "nursery rhymes",
+  "kids songs",
+  "toddler songs"
+ ],
+ "bpm": 104,
+ "set": "farm",
+ "time": "day",
+ "cast": [
+  "baby",
+  "sis",
+  "mom",
+  "dad",
+  "pup",
+  "cow",
+  "pig",
+  "duck"
+ ],
+ "arrangement": {
+  "melody": "xylophone",
+  "melody2": "whistle",
+  "chords": "banjo",
+  "chord_style": "bounce",
+  "bass": "tuba",
+  "drums": "march",
+  "pad": null
+ },
+ "intro_bars": 2,
+ "intro_chords": "C:4 G:4",
+ "outro_bars": 2,
+ "outro_chords": "C:8",
+ "outro_text": "Bye bye, farm friends!",
+ "thumb_t": 9.0,
+ "sections": [
+  {
+   "name": "Verse 1 Cow",
+   "time": "day",
+   "lines": [
+    {
+     "lyric": "Old Mac-Don-ald had a farm,",
+     "notes": "C4:1 C4:1 C4:1 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "baby",
+     "shot": "wide",
+     "do": {
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Old Mac-Don-ald had a farm,",
+     "notes": "C4:1 C4:1 C4:1 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "baby",
+     "shot": "medium:baby",
+     "do": {
+      "baby": "point",
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "E-I-E-I-O!",
+     "notes": "E4:1.5 E4:1.5 D4:1.5 D4:1.5 C4:2",
+     "chords": "C:4 G:2 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "E-I-E-I-O!",
+     "notes": "E4:1.5 E4:1.5 D4:1.5 D4:1.5 C4:2",
+     "chords": "C:4 G:2 C:2",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "And on his farm he had a cow,",
+     "notes": "C4:1 C4:1 C4:.5 C4:.5 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "sis",
+     "shot": "medium:cow",
+     "do": {
+      "cow": "jump",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "And on his farm he had a cow,",
+     "notes": "C4:1 C4:1 C4:.5 C4:.5 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "sis",
+     "shot": "close:cow",
+     "do": {
+      "cow": "wag"
+     }
+    },
+    {
+     "lyric": "E-I-E-I-O!",
+     "notes": "E4:1.5 E4:1.5 D4:1.5 D4:1.5 C4:2",
+     "chords": "C:4 G:2 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "E-I-E-I-O!",
+     "notes": "E4:1.5 E4:1.5 D4:1.5 D4:1.5 C4:2",
+     "chords": "C:4 G:2 C:2",
+     "singer": "all",
+     "shot": "two:baby,cow",
+     "do": {
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "With a moo-moo here and a moo-moo there,",
+     "notes": "G4:.5 E4:.5 E4:.5 E4:.5 E4:1 G4:.5 E4:.5 E4:.5 E4:.5 E4:1",
+     "chords": "C:6",
+     "singer": "all",
+     "shot": "medium:cow",
+     "do": {
+      "cow": "wag",
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "With a moo-moo here and a moo-moo there,",
+     "notes": "G4:.5 E4:.5 E4:.5 E4:.5 E4:1 G4:.5 E4:.5 E4:.5 E4:.5 E4:1",
+     "chords": "C:6",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "jump"
+     }
+    },
+    {
+     "lyric": "Old Mac-Don-ald had a farm,",
+     "notes": "C4:1 C4:1 C4:1 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Old Mac-Don-ald had a farm,",
+     "notes": "C4:1 C4:1 C4:1 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "cheer"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Verse 2 Pig",
+   "time": "day",
+   "lines": [
+    {
+     "lyric": "Old Mac-Don-ald had a farm,",
+     "notes": "C4:1 C4:1 C4:1 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "baby",
+     "shot": "wide",
+     "do": {
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Old Mac-Don-ald had a farm,",
+     "notes": "C4:1 C4:1 C4:1 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "baby",
+     "shot": "medium:baby",
+     "do": {
+      "baby": "point",
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "E-I-E-I-O!",
+     "notes": "E4:1.5 E4:1.5 D4:1.5 D4:1.5 C4:2",
+     "chords": "C:4 G:2 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "E-I-E-I-O!",
+     "notes": "E4:1.5 E4:1.5 D4:1.5 D4:1.5 C4:2",
+     "chords": "C:4 G:2 C:2",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "And on his farm he had a pig,",
+     "notes": "C4:1 C4:1 C4:.5 C4:.5 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "sis",
+     "shot": "medium:pig",
+     "do": {
+      "pig": "jump",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "And on his farm he had a pig,",
+     "notes": "C4:1 C4:1 C4:.5 C4:.5 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "sis",
+     "shot": "close:pig",
+     "do": {
+      "pig": "wag"
+     }
+    },
+    {
+     "lyric": "E-I-E-I-O!",
+     "notes": "E4:1.5 E4:1.5 D4:1.5 D4:1.5 C4:2",
+     "chords": "C:4 G:2 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "E-I-E-I-O!",
+     "notes": "E4:1.5 E4:1.5 D4:1.5 D4:1.5 C4:2",
+     "chords": "C:4 G:2 C:2",
+     "singer": "all",
+     "shot": "two:baby,pig",
+     "do": {
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "With a oink-oink here and a oink-oink there,",
+     "notes": "G4:.5 E4:.5 E4:.5 E4:.5 E4:1 G4:.5 E4:.5 E4:.5 E4:.5 E4:1",
+     "chords": "C:6",
+     "singer": "all",
+     "shot": "medium:pig",
+     "do": {
+      "pig": "wag",
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "With a oink-oink here and a oink-oink there,",
+     "notes": "G4:.5 E4:.5 E4:.5 E4:.5 E4:1 G4:.5 E4:.5 E4:.5 E4:.5 E4:1",
+     "chords": "C:6",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "jump"
+     }
+    },
+    {
+     "lyric": "Old Mac-Don-ald had a farm,",
+     "notes": "C4:1 C4:1 C4:1 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Old Mac-Don-ald had a farm,",
+     "notes": "C4:1 C4:1 C4:1 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "cheer"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Verse 3 Duck",
+   "time": "day",
+   "lines": [
+    {
+     "lyric": "Old Mac-Don-ald had a farm,",
+     "notes": "C4:1 C4:1 C4:1 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "baby",
+     "shot": "wide",
+     "do": {
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Old Mac-Don-ald had a farm,",
+     "notes": "C4:1 C4:1 C4:1 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "baby",
+     "shot": "medium:baby",
+     "do": {
+      "baby": "point",
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "E-I-E-I-O!",
+     "notes": "E4:1.5 E4:1.5 D4:1.5 D4:1.5 C4:2",
+     "chords": "C:4 G:2 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "E-I-E-I-O!",
+     "notes": "E4:1.5 E4:1.5 D4:1.5 D4:1.5 C4:2",
+     "chords": "C:4 G:2 C:2",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "And on his farm he had a duck,",
+     "notes": "C4:1 C4:1 C4:.5 C4:.5 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "sis",
+     "shot": "medium:duck",
+     "do": {
+      "duck": "jump",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "And on his farm he had a duck,",
+     "notes": "C4:1 C4:1 C4:.5 C4:.5 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "sis",
+     "shot": "close:duck",
+     "do": {
+      "duck": "wag"
+     }
+    },
+    {
+     "lyric": "E-I-E-I-O!",
+     "notes": "E4:1.5 E4:1.5 D4:1.5 D4:1.5 C4:2",
+     "chords": "C:4 G:2 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "E-I-E-I-O!",
+     "notes": "E4:1.5 E4:1.5 D4:1.5 D4:1.5 C4:2",
+     "chords": "C:4 G:2 C:2",
+     "singer": "all",
+     "shot": "two:baby,duck",
+     "do": {
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "With a quack-quack here and a quack-quack there,",
+     "notes": "G4:.5 E4:.5 E4:.5 E4:.5 E4:1 G4:.5 E4:.5 E4:.5 E4:.5 E4:1",
+     "chords": "C:6",
+     "singer": "all",
+     "shot": "medium:duck",
+     "do": {
+      "duck": "wag",
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "With a quack-quack here and a quack-quack there,",
+     "notes": "G4:.5 E4:.5 E4:.5 E4:.5 E4:1 G4:.5 E4:.5 E4:.5 E4:.5 E4:1",
+     "chords": "C:6",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "jump"
+     }
+    },
+    {
+     "lyric": "Old Mac-Don-ald had a farm,",
+     "notes": "C4:1 C4:1 C4:1 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Old Mac-Don-ald had a farm,",
+     "notes": "C4:1 C4:1 C4:1 G4:1 A4:1 A4:1 G4:2",
+     "chords": "C:4 F:2 C:2",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "cheer"
+     }
+    }
+   ]
+  }
+ ]
+}
