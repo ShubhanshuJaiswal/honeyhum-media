@@ -92,6 +92,33 @@
      "note": "backlog song, full song not yet rendered"
     }
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": null,
+   "songs": [],
+   "new": [
+    "pat-a-cake",
+    "veggie-yum"
+   ],
+   "shorts": [
+    {
+     "id": "pat-a-cake-short",
+     "scheduled": "2026-12-12T10:30+01:00",
+     "post": "post_50f115fa7085db39"
+    },
+    {
+     "id": "veggie-yum-short",
+     "scheduled": "2026-12-12T13:30+01:00",
+     "post": "post_a41fc8a0270b4986"
+    },
+    {
+     "id": "brush-night-short",
+     "scheduled": "2026-12-12T18:30+01:00",
+     "post": "post_30caabe435ea4230",
+     "note": "backlog song, full song not yet rendered"
+    }
+   ]
   }
  ]
 }

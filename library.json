@@ -101,5 +101,33 @@
   "added": "2026-12-11",
   "last_used": null,
   "short": true
+ },
+ {
+  "id": "pat-a-cake",
+  "title": "Pat-a-Cake Baker's Man",
+  "duration": 165.57,
+  "kind": "classic",
+  "sets": [
+   "bedroom",
+   "park"
+  ],
+  "added": "2026-12-12",
+  "last_used": null,
+  "short": true,
+  "short_published": "2026-12-12"
+ },
+ {
+  "id": "veggie-yum",
+  "title": "Yum Yum Veggies With Pip",
+  "duration": 171.7,
+  "kind": "original",
+  "sets": [
+   "farm",
+   "park"
+  ],
+  "added": "2026-12-12",
+  "last_used": null,
+  "short": true,
+  "short_published": "2026-12-12"
  }
 ]

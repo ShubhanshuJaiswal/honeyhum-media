@@ -1,0 +1,317 @@
+{
+ "id": "pat-a-cake",
+ "title": "Pat-a-Cake Baker's Man",
+ "kind": "classic",
+ "tags": [
+  "pat a cake",
+  "pat a cake baker's man",
+  "nursery rhymes",
+  "kids songs",
+  "toddler songs",
+  "baking song"
+ ],
+ "bpm": 104,
+ "transpose": 0,
+ "set": "park",
+ "time": "day",
+ "cast": [
+  "baby",
+  "sis",
+  "mom",
+  "dad",
+  "pup"
+ ],
+ "arrangement": {
+  "melody": "xylophone",
+  "melody2": null,
+  "chords": "guitar",
+  "chord_style": "bounce",
+  "bass": "tuba",
+  "drums": "pop",
+  "pad": null
+ },
+ "intro_bars": 2,
+ "intro_chords": "C:4 G:4",
+ "outro_bars": 2,
+ "outro_chords": "C:8",
+ "outro_text": "Yum! Cake for everyone!",
+ "thumb_t": 12.0,
+ "sections": [
+  {
+   "name": "Verse 1",
+   "set": "park",
+   "time": "day",
+   "lines": [
+    {
+     "lyric": "Pat-a-cake, pat-a-cake, bak-er's man,",
+     "notes": "C4:1 E4:1 G4:1 E4:1 A4:1 G4:1 E4:1 C4:1 C4:2",
+     "chords": "C:4 F:4 C:2",
+     "singer": "baby",
+     "shot": "medium:baby",
+     "do": {
+      "baby": "clap",
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "Pat-a-cake, pat-a-cake, bak-er's man,",
+     "notes": "C4:1 E4:1 G4:1 E4:1 A4:1 G4:1 E4:1 C4:1 C4:2",
+     "chords": "C:4 F:4 C:2",
+     "singer": "baby",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Bake me a cake as fast as you can,",
+     "notes": "C4:1 D4:1 E4:1 G4:1 A4:1 G4:1 E4:1 D4:1 E4:2",
+     "chords": "C:4 G:4 C:2",
+     "singer": "sis",
+     "shot": "medium:sis",
+     "do": {
+      "sis": "clap",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Bake me a cake as fast as you can,",
+     "notes": "C4:1 D4:1 E4:1 G4:1 A4:1 G4:1 E4:1 D4:1 E4:2",
+     "chords": "C:4 G:4 C:2",
+     "singer": "sis",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Pat it and prick it and mark it with P,",
+     "notes": "C4:1 C4:1 C4:1 D4:1 D4:1 E4:1 E4:1 G4:1 G4:1 D4:2",
+     "chords": "F:4 C:4 G:3",
+     "singer": "mom",
+     "shot": "medium:mom",
+     "do": {
+      "mom": "point",
+      "*": "nod"
+     }
+    },
+    {
+     "lyric": "Pat it and prick it and mark it with P,",
+     "notes": "C4:1 C4:1 C4:1 D4:1 D4:1 E4:1 E4:1 G4:1 G4:1 D4:2",
+     "chords": "F:4 C:4 G:3",
+     "singer": "mom",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "And put it in the ov-en for Pip and me!",
+     "notes": "A4:1 A4:1 A4:1 G4:1 G4:1 E4:1 E4:1 E4:1 D4:1 D4:1 C4:2",
+     "chords": "C:4 G:4 C:4",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "cheer"
+     }
+    },
+    {
+     "lyric": "And put it in the ov-en for Pip and me!",
+     "notes": "A4:1 A4:1 A4:1 G4:1 G4:1 E4:1 E4:1 E4:1 D4:1 D4:1 C4:2",
+     "chords": "C:4 G:4 C:4",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "set": "bedroom",
+   "time": "day",
+   "lines": [
+    {
+     "lyric": "Pat-a-cake, pat-a-cake, bak-er's man,",
+     "notes": "C4:1 E4:1 G4:1 E4:1 A4:1 G4:1 E4:1 C4:1 C4:2",
+     "chords": "C:4 F:4 C:2",
+     "singer": "sis",
+     "shot": "two:sis,baby",
+     "do": {
+      "sis": "clap",
+      "baby": "clap"
+     }
+    },
+    {
+     "lyric": "Pat-a-cake, pat-a-cake, bak-er's man,",
+     "notes": "C4:1 E4:1 G4:1 E4:1 A4:1 G4:1 E4:1 C4:1 C4:2",
+     "chords": "C:4 F:4 C:2",
+     "singer": "sis",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Mix the flour as fast as you can,",
+     "notes": "C4:1 D4:1 E4:1 G4:1 G4:1 E4:1 D4:1 E4:2",
+     "chords": "C:4 G:4 C:1",
+     "singer": "dad",
+     "shot": "medium:dad",
+     "do": {
+      "dad": "nod",
+      "*": "sway"
+     }
+    },
+    {
+     "lyric": "Mix the flour as fast as you can,",
+     "notes": "C4:1 D4:1 E4:1 G4:1 G4:1 E4:1 D4:1 E4:2",
+     "chords": "C:4 G:4 C:1",
+     "singer": "dad",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Stir it and sprinkle it, yum, yum, yum,",
+     "notes": "C4:1 C4:1 D4:1 D4:1 E4:1 E4:1 G4:1 D4:2",
+     "chords": "F:4 C:4 G:1",
+     "singer": "baby",
+     "shot": "close:baby",
+     "do": {
+      "baby": "cheer"
+     }
+    },
+    {
+     "lyric": "Stir it and sprinkle it, yum, yum, yum,",
+     "notes": "C4:1 C4:1 D4:1 D4:1 E4:1 E4:1 G4:1 D4:2",
+     "chords": "F:4 C:4 G:1",
+     "singer": "baby",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Cake for Mum-my and cake for Dad-dy!",
+     "notes": "A4:1 A4:1 G4:1 G4:1 E4:1 E4:1 D4:1 D4:1 C4:2",
+     "chords": "C:4 G:4 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Cake for Mum-my and cake for Dad-dy!",
+     "notes": "A4:1 A4:1 G4:1 G4:1 E4:1 E4:1 D4:1 D4:1 C4:2",
+     "chords": "C:4 G:4 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Cake Dance",
+   "instrumental": "C:4 F:4 G:4 C:4 C:4 F:4 G:4 C:4",
+   "melody": "C5:1 E5:1 G5:1 E5:1 A5:1 G5:1 E5:2 D5:1 E5:1 G5:1 A5:1 G5:2 E5:2 C5:1 D5:1 E5:1 G5:1 A5:1 G5:1 E5:1 D5:1 C5:4",
+   "shot": "orbit",
+   "do": {
+    "*": "dance"
+   }
+  },
+  {
+   "name": "Final Verse",
+   "set": "park",
+   "time": "day",
+   "lines": [
+    {
+     "lyric": "Pat-a-cake, pat-a-cake, bak-er's man,",
+     "notes": "C4:1 E4:1 G4:1 E4:1 A4:1 G4:1 E4:1 C4:1 C4:2",
+     "chords": "C:4 F:4 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "clap"
+     }
+    },
+    {
+     "lyric": "Pat-a-cake, pat-a-cake, bak-er's man,",
+     "notes": "C4:1 E4:1 G4:1 E4:1 A4:1 G4:1 E4:1 C4:1 C4:2",
+     "chords": "C:4 F:4 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Bake us a cake as fast as you can,",
+     "notes": "C4:1 D4:1 E4:1 G4:1 A4:1 G4:1 E4:1 D4:1 E4:2",
+     "chords": "C:4 G:4 C:2",
+     "singer": "all",
+     "shot": "orbit",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Bake us a cake as fast as you can,",
+     "notes": "C4:1 D4:1 E4:1 G4:1 A4:1 G4:1 E4:1 D4:1 E4:2",
+     "chords": "C:4 G:4 C:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Pat it and share it with all our friends,",
+     "notes": "C4:1 C4:1 D4:1 D4:1 E4:1 E4:1 G4:1 G4:1 D4:2",
+     "chords": "F:4 C:4 G:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "hug"
+     }
+    },
+    {
+     "lyric": "Pat it and share it with all our friends,",
+     "notes": "C4:1 C4:1 D4:1 D4:1 E4:1 E4:1 G4:1 G4:1 D4:2",
+     "chords": "F:4 C:4 G:2",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    },
+    {
+     "lyric": "Pat-a-cake, pat-a-cake, yay!",
+     "notes": "A4:1 A4:1 G4:1 E4:1 E4:1 D4:1 C4:2",
+     "chords": "C:4 G:4",
+     "singer": "all",
+     "shot": "medium:baby",
+     "do": {
+      "baby": "cheer",
+      "*": "cheer"
+     }
+    },
+    {
+     "lyric": "Pat-a-cake, pat-a-cake, yay!",
+     "notes": "A4:1 A4:1 G4:1 E4:1 E4:1 D4:1 C4:2",
+     "chords": "C:4 G:4",
+     "singer": "all",
+     "shot": "wide",
+     "do": {
+      "*": "dance"
+     }
+    }
+   ]
+  }
+ ]
+}
